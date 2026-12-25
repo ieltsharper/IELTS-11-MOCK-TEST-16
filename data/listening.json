@@ -1,0 +1,205 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Library services</strong></p><p>Example</p><p>Area of living: in the west of Perthon</p><p>Best option – Minack Library</p><p>Located in [[1]] Street, next to the [[2]]</p><p>Saturdays: open until [[3]] pm</p><p class=\"n-h\"><strong>Children’s activities</strong></p><ul><li>A [[4]] club (5–13 year olds)</li><li>A [[5]] club (every other Saturday)</li></ul><p class=\"n-h\"><strong>Adult activities</strong></p><ul><li>Book of the Month club</li><li>Can meet local [[6]] (about once a year)</li></ul><p class=\"n-h\"><strong>Services</strong></p><ul><li>Can borrow [[7]]</li><li>Computers are available (can be booked)</li><li>Various [[8]] are available</li><li>Can drop off books, etc. via the letter box (must give card [[9]])</li></ul><p class=\"n-h\"><strong>Library shop sells</strong></p><ul><li>Postcards (small selection)</li><li>[[10]] (wide range)</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "select",
+     "from": 11,
+     "to": 16,
+     "head": "Questions 11–16",
+     "instr": [
+      "Label the plan below.",
+      "Choose the correct letter, <strong>A–H</strong>, next to Questions 11–16."
+     ],
+     "img": "img/campsite-plan.png",
+     "imgAlt": "Plan of Forest Lake Campsite with places marked A to H",
+     "letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "items": [
+      {
+       "n": 11,
+       "t": "Toilet block"
+      },
+      {
+       "n": 12,
+       "t": "Shower block"
+      },
+      {
+       "n": 13,
+       "t": "Tent site"
+      },
+      {
+       "n": 14,
+       "t": "Cabins"
+      },
+      {
+       "n": 15,
+       "t": "Barbecue area"
+      },
+      {
+       "n": 16,
+       "t": "Bike trail"
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 17,
+     "to": 18,
+     "head": "Questions 17 and 18",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which TWO items is it recommended that campers bring?",
+     "options": {
+      "A": "earplugs",
+      "B": "sunscreen",
+      "C": "swimming toy",
+      "D": "torch",
+      "E": "boots"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 19,
+     "to": 20,
+     "head": "Questions 19 and 20",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which does the organiser suggest are the TWO most popular concert items?",
+     "options": {
+      "A": "acting",
+      "B": "dancing",
+      "C": "poetry recital",
+      "D": "singing",
+      "E": "storytelling"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "multi",
+     "from": 21,
+     "to": 23,
+     "head": "Questions 21–23",
+     "instr": [
+      "Choose <strong>THREE</strong> letters, <strong>A–H</strong>."
+     ],
+     "prompt": "Which THREE aspects of her assignment caused Lena to lose marks?",
+     "options": {
+      "A": "choice of company",
+      "B": "accuracy of information",
+      "C": "lack of research",
+      "D": "late submission",
+      "E": "poor planning",
+      "F": "presentation",
+      "G": "repetition",
+      "H": "writing style"
+     }
+    },
+    {
+     "type": "mcq",
+     "from": 24,
+     "to": 26,
+     "head": "Questions 24–26",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 24,
+       "q": "Lena should have added that JustCoffee offers",
+       "options": {
+        "A": "technical help.",
+        "B": "financial aid.",
+        "C": "agricultural advice."
+       }
+      },
+      {
+       "n": 25,
+       "q": "JustCoffee pays its suppliers",
+       "options": {
+        "A": "standard market rates.",
+        "B": "twice as much as other companies.",
+        "C": "three times the global average."
+       }
+      },
+      {
+       "n": 26,
+       "q": "Lena should have found out more about",
+       "options": {
+        "A": "farming methods.",
+        "B": "market expansion.",
+        "C": "producer countries."
+       }
+      }
+     ]
+    },
+    {
+     "type": "html",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "Complete the sentences below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<p>The tutor asks Lena to write a [[27]] document for the university’s files.</p><p>Lena should describe the company’s eight [[28]]</p><p>Lena will state that some of the profit is spent on equipment such as [[29]] for the community.</p><p>Lena will add that what is known as ‘[[30]]’ is the most significant benefit to JustCoffee’s suppliers.</p>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD ONLY</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Ethics in Engineering</strong></p><p>Ethics – principles relating to right and wrong conduct</p><p>At first, engineers saw ethics as a [[31]] issue</p><p>Attitudes changed because of three disasters involving the collapse of [[32]]</p><ul><li>1876 – USA (metal fatigue)</li><li>1879 – Scotland (the impact of [[33]] on the structure was miscalculated)</li><li>1907 – Canada (the structure could not support its own [[34]] )</li></ul><p class=\"n-h\"><strong>Boston Molasses Disaster</strong></p><ul><li>At the time, molasses was the main [[35]] used in the USA</li><li>Boston company: collapse of a [[36]] released 8 million litres of molasses</li><li>The wave of molasses destroyed buildings and the railway</li><li>Local residents insisted on a [[37]] of the molasses company</li></ul><p class=\"n-h\"><strong>Causes of the accident</strong></p><ul><li>Insufficient [[38]] check</li><li>The fermentation caused the rising of [[39]]</li></ul><p>Now, every engineer has to have a [[40]]</p>"
+    }
+   ]
+  }
+ ]
+}
